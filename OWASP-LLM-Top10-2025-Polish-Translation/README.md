@@ -10,7 +10,7 @@ Polish translation of the **OWASP Top 10 for LLM Applications 2025**.
 **Language:** Polish (pl)  
 **Version:** 2025
 
-The translation includes the preface and all ten LLM risk categories, available in Markdown (`.md`) and Microsoft Word (`.docx`) formats.
+The translation includes the preface and all ten LLM risk categories, available in Markdown (`.md`) format.
 
 ## Original Project
 
