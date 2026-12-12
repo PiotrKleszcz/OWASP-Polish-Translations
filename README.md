@@ -10,6 +10,7 @@ This repository brings together Polish translations of OWASP publications, with 
 |---|---|---|
 | Application Security Verification Standard (ASVS) | 5.0.0 | [OWASP ASVS 5.0.0](OWASP-ASVS-5.0.0-Polish-Translation/) |
 | Artificial Intelligence Security Verification Standard (AISVS) | 1.0 | [OWASP AISVS 1.0](OWASP-AISVS-Polish-Translation/) |
+| OWASP Top 10 | 2025 | [OWASP Top 10 — 2025](OWASP-Top10-2025-Polish-Translation/) |
 | API Security Top 10 | 2023 | [OWASP API Security Top 10 — 2023](OWASP-API-Security-Top10-2023-Polish-Translation/) |
 | Top 10 for LLM Applications | 2025 | [OWASP LLM Top 10 — 2025](OWASP-LLM-Top10-2025-Polish-Translation/) |
 | GenAI LLM Top 10 | 2026 | [OWASP LLM Top 10 — 2026](OWASP-LLM-Top10-2026-Polish-Translation/) |
@@ -39,6 +40,7 @@ The original publications are maintained by OWASP and their respective contribut
 
 - [OWASP ASVS](https://github.com/OWASP/ASVS)
 - [OWASP AISVS](https://github.com/OWASP/AISVS)
+- [OWASP Top 10](https://github.com/OWASP/Top10)
 - [OWASP API Security](https://github.com/OWASP/API-Security)
 - [OWASP GenAI Security Project](https://genai.owasp.org/)
 
