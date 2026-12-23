@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1696" height="2195" viewBox="0 0 1696 2195">
+
+  <image href="images/Preface_Figure.png" xlink:href="images/Preface_Figure.png" width="1696" height="2195"/>
+
+  <!-- Cover residual OCR artifacts -->
+  <g fill="#ffffff">
+    <rect x="10" y="194" width="928" height="180"/>
+    <rect x="170" y="1330" width="1350" height="275"/>
+    <rect x="170" y="1645" width="1300" height="160"/>
+    <rect x="170" y="1980" width="280" height="120"/>
+  </g>
+
+  <!-- Project branding -->
+  <text id="t0"
+        x="474" y="310"
+        text-anchor="middle"
+        font-family="Arial, Liberation Sans, sans-serif"
+        font-size="76"
+        font-weight="700"
+        fill="#201820">GenAI SECURITY</text>
+
+  <!-- Document title -->
+  <g font-family="Arial, Liberation Sans, sans-serif"
+     font-size="82"
+     font-weight="700"
+     fill="#172b35">
+    <text id="t1" x="199" y="1464">OWASP Top 10 For Agentic</text>
+    <text id="t2" x="199" y="1570">Applications 2026</text>
+  </g>
+
+  <!-- Project and initiative -->
+  <g font-family="Arial, Liberation Sans, sans-serif"
+     font-size="42"
+     font-weight="400"
+     fill="#263c46">
+    <text id="t3" x="199" y="1710">OWASP Gen AI Security Project -</text>
+    <text id="t4" x="199" y="1768">Agentic Security Initiative</text>
+  </g>
+
+  <!-- Version and publication date -->
+  <g font-family="Arial, Liberation Sans, sans-serif"
+     fill="#263c46">
+    <text id="t5" x="199" y="2026" font-size="26" font-weight="700">Wersja 2026</text>
+    <text id="t6" x="199" y="2078" font-size="22">Grudzień 2025 r.</text>
+  </g>
+
+</svg>
