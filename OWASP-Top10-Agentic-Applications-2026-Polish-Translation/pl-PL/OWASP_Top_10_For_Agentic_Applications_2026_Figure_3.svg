@@ -1,0 +1,69 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1696" height="1846" viewBox="0 0 1696 1846">
+
+  <image href="images/OWASP_Top_10_For_Agentic_Applications_2026_Figure_3.png" xlink:href="images/OWASP_Top_10_For_Agentic_Applications_2026_Figure_3.png" width="1696" height="1846"/>
+
+  <!-- Cover residual OCR artifacts -->
+  <g fill="#ffffff">
+    <rect x="420" y="590" width="1150" height="125"/>
+    <rect x="420" y="810" width="1150" height="1036"/>
+  </g>
+
+  <!-- Table of contents -->
+  <g font-family="Arial, Liberation Sans, sans-serif" fill="#172b35">
+
+    <text id="t0" x="462" y="681" font-size="56" font-weight="700">Spis treści</text>
+
+    <!-- Introduction -->
+    <g font-size="30" font-weight="700">
+      <text id="t1" x="459" y="886">List od kierowników projektu Agentic Top 10</text>
+      <text id="t2" x="459" y="961">Agentic Top 10 w skrócie</text>
+    </g>
+
+    <!-- ASI01 -->
+    <text id="t3" x="459" y="1035" font-size="30" font-weight="700">ASI01: Przejęcie celu agenta</text>
+
+    <g font-size="26">
+      <text id="t4" x="501" y="1104">Opis</text>
+      <text id="t5" x="501" y="1172">Typowe przykłady podatności</text>
+      <text id="t6" x="501" y="1240">Przykładowe scenariusze ataków</text>
+      <text id="t7" x="501" y="1307">Wytyczne dotyczące zapobiegania i łagodzenia skutków</text>
+      <text id="t8" x="501" y="1369">Materiały źródłowe</text>
+    </g>
+
+    <!-- ASI02 -->
+    <text id="t9" x="459" y="1449" font-size="30" font-weight="700">ASI02: Niewłaściwe użycie i wykorzystywanie narzędzi</text>
+
+    <g font-size="26">
+      <text id="t10" x="501" y="1517">Opis</text>
+      <text id="t11" x="501" y="1585">Typowe przykłady podatności</text>
+      <text id="t12" x="501" y="1653">Przykładowe scenariusze ataków</text>
+      <text id="t13" x="501" y="1721">Wytyczne dotyczące zapobiegania i łagodzenia skutków</text>
+      <text id="t14" x="501" y="1783">Materiały źródłowe</text>
+    </g>
+
+    <!-- Page numbers -->
+    <g text-anchor="end">
+      <g font-size="30" font-weight="700">
+        <text x="1495" y="886">6</text>
+        <text x="1495" y="961">8</text>
+        <text x="1495" y="1035">9</text>
+        <text x="1495" y="1449">12</text>
+      </g>
+
+      <g font-size="26">
+        <text x="1495" y="1104">9</text>
+        <text x="1495" y="1172">9</text>
+        <text x="1495" y="1240">10</text>
+        <text x="1495" y="1307">10</text>
+        <text x="1495" y="1369">11</text>
+        <text x="1495" y="1517">12</text>
+        <text x="1495" y="1585">12</text>
+        <text x="1495" y="1653">13</text>
+        <text x="1495" y="1721">13</text>
+        <text x="1495" y="1783">14</text>
+      </g>
+    </g>
+
+  </g>
+</svg>
