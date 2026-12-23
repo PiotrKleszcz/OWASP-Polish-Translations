@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" xml:lang="pl" font-family="Liberation Sans, Arial, sans-serif" fill="#132b3a" text-anchor="middle">
+<title>Agentic Top 10 w skrócie</title>
+<desc>Dane wejściowe, integracja i przetwarzanie oraz dane wyjściowe. ASI04, ASI05 i ASI08 obejmują cały system.</desc>
+<metadata>OWASP GenAI Security Project — OWASP Top 10 for Agentic Applications 2026, p. 8. Polish translation and vector reconstruction by Fifth Ace. https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/ — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/</metadata>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto-start-reverse"><path d="M1 1L6 4 1 7" fill="none" stroke="#132b3a"/></marker></defs>
+<rect width="1600" height="960" fill="white"/>
+<rect x="34" y="42" width="465" height="854" rx="43" fill="white" stroke="#132b3a" stroke-width="2.4" />
+<rect x="111.5" y="22" width="310" height="44" rx="21" fill="#132b3a" stroke="#132b3a" stroke-width="2.4" />
+<text x="266.5" y="51" font-size="21" font-weight="700" fill="white">Dane wejściowe</text>
+<rect x="520" y="42" width="520" height="854" rx="43" fill="white" stroke="#132b3a" stroke-width="2.4" />
+<rect x="625" y="22" width="310" height="44" rx="21" fill="#132b3a" stroke="#132b3a" stroke-width="2.4" />
+<text x="780" y="51" font-size="21" font-weight="700" fill="white">Integracja/przetwarzanie</text>
+<rect x="1080" y="42" width="486" height="854" rx="43" fill="white" stroke="#132b3a" stroke-width="2.4" />
+<rect x="1168" y="22" width="310" height="44" rx="21" fill="#132b3a" stroke="#132b3a" stroke-width="2.4" />
+<text x="1323" y="51" font-size="21" font-weight="700" fill="white">Dane wyjściowe</text>
+<rect x="152" y="164" width="188" height="142" rx="16" fill="white" stroke="#132b3a" stroke-width="2.4" /><g transform="translate(246 204)">
+<path d="M-11 -7a11 11 0 1 0 22 0a11 11 0 1 0 -22 0M-20 23q0 -18 20 -18t20 18 M10 -15h22v18h-6l-5 6V3h-5" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="246" y="262" font-size="21" font-weight="400" fill="#132b3a">Polecenia</text>
+<text x="246" y="287" font-size="21" font-weight="400" fill="#132b3a">użytkownika</text>
+<rect x="152" y="374" width="188" height="142" rx="16" fill="white" stroke="#132b3a" stroke-width="2.4" /><g transform="translate(246 414)">
+<path d="M-25 0a25 25 0 1 0 50 0a25 25 0 1 0 -50 0M-25 0h50M-22 -12h44M-22 12h44M0 -25Q-23 0 0 25Q23 0 0 -25" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="246" y="489" font-size="21" font-weight="400" fill="#132b3a">API</text>
+<rect x="152" y="590" width="188" height="142" rx="16" fill="white" stroke="#132b3a" stroke-width="2.4" /><g transform="translate(246 630)">
+<path d="M-17 -11h34v23h-34z M0 -11v-7 m-3 -3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0 M-7 -2v3M7 -2v3M-5 12v7m10 0v-7M-22 26v-7h44v7" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="246" y="688" font-size="21" font-weight="400" fill="#132b3a">Agenci</text>
+<text x="246" y="713" font-size="21" font-weight="400" fill="#132b3a">zewnętrzni</text>
+<rect x="1226" y="590" width="188" height="142" rx="16" fill="white" stroke="#132b3a" stroke-width="2.4" /><g transform="translate(1320 630)">
+<path d="M-17 -11h34v23h-34z M0 -11v-7 m-3 -3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0 M-7 -2v3M7 -2v3M-5 12v7m10 0v-7M-22 26v-7h44v7" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="1320" y="688" font-size="21" font-weight="400" fill="#132b3a">Agenci</text>
+<text x="1320" y="713" font-size="21" font-weight="400" fill="#132b3a">zewnętrzni</text>
+<rect x="558" y="164" width="200" height="142" rx="16" fill="white" stroke="#132b3a" stroke-width="2.4" /><g transform="translate(658 204)">
+<path d="M-23 -19l14 14m0 -14l-14 14M9 5l14 14m0 -14l-14 14M-21 12a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M-8 6l30 -28H10M22 -22v12" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="658" y="262" font-size="21" font-weight="400" fill="#132b3a">Polityka i ład</text>
+<text x="658" y="287" font-size="21" font-weight="400" fill="#132b3a">organizacyjny</text>
+<rect x="791" y="164" width="210" height="142" rx="16" fill="white" stroke="#132b3a" stroke-width="2.4" /><g transform="translate(896 204)">
+<path d="M-11 -7a11 11 0 1 0 22 0a11 11 0 1 0 -22 0M-20 23q0 -18 20 -18t20 18" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="896" y="262" font-size="21" font-weight="400" fill="#132b3a">Z udziałem</text>
+<text x="896" y="287" font-size="21" font-weight="400" fill="#132b3a">człowieka</text>
+<rect x="1115" y="374" width="178" height="142" rx="16" fill="white" stroke="#132b3a" stroke-width="2.4" /><g transform="translate(1204 414)">
+<path d="M-24 13v-32h18l10 23h18M-25 13h8m12 0h22M-17 13a6 6 0 1 0 12 0a6 6 0 1 0 -12 0M17 13a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M15 -22h7v7h-7zM15 -9h7v7h-7z" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="1204" y="489" font-size="21" font-weight="400" fill="#132b3a">Narzędzia</text>
+<rect x="1352" y="374" width="176" height="142" rx="16" fill="white" stroke="#132b3a" stroke-width="2.4" /><g transform="translate(1440 414)">
+<path d="M-25 -19h50v40h-50zM-25 -9h50M0 -26v37m-9 -9l9 9 9 -9" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="1440" y="489" font-size="21" font-weight="400" fill="#132b3a">API/zasoby</text>
+<rect x="557" y="373" width="432" height="242" rx="28" fill="white" stroke="#132b3a" stroke-width="2.4" />
+<rect x="604" y="403" width="120" height="105" rx="14" fill="#eef0f1" stroke="none" stroke-width="2.4" stroke-dasharray="8 5"/><g transform="translate(664 440) scale(.83)">
+<path d="M-17 -11h34v23h-34z M0 -11v-7 m-3 -3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0 M-7 -2v3M7 -2v3M-5 12v7m10 0v-7M-22 26v-7h44v7" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="664" y="492" font-size="21" font-weight="400" fill="#132b3a">Agent</text>
+<rect x="773" y="403" width="120" height="105" rx="14" fill="#eef0f1" stroke="#d92430" stroke-width="2.4" stroke-dasharray="8 5"/><g transform="translate(833 440) scale(.83)">
+<path d="M-17 -11h34v23h-34z M0 -11v-7 m-3 -3a3 3 0 1 0 6 0a3 3 0 1 0 -6 0 M-7 -2v3M7 -2v3M-5 12v7m10 0v-7M-22 26v-7h44v7" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="833" y="492" font-size="21" font-weight="400" fill="#132b3a">Agent</text>
+<rect x="410" y="656" width="202" height="152" rx="16" fill="white" stroke="#132b3a" stroke-width="2.4" />
+<rect x="483" y="672" width="56" height="10" rx="5" fill="white" stroke="#132b3a" stroke-width="2.4" />
+<rect x="483" y="686" width="56" height="10" rx="5" fill="white" stroke="#132b3a" stroke-width="2.4" />
+<rect x="483" y="700" width="56" height="10" rx="5" fill="white" stroke="#132b3a" stroke-width="2.4" />
+<text x="511" y="739" font-size="21" font-weight="400" fill="#132b3a">Dane z</text>
+<text x="511" y="765" font-size="21" font-weight="400" fill="#132b3a">podłączonych</text>
+<text x="511" y="791" font-size="21" font-weight="400" fill="#132b3a">źródeł/RAG</text>
+<rect x="689" y="656" width="180" height="142" rx="16" fill="white" stroke="#132b3a" stroke-width="2.4" /><g transform="translate(779 696)">
+<path d="M-22 -15a22 7 0 1 0 44 0a22 7 0 1 0 -44 0v33q22 14 44 0v-33M-22 -4q22 14 44 0M-22 7q22 14 44 0" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="779" y="771" font-size="21" font-weight="400" fill="#132b3a">Pamięć</text>
+<path d="M417 235H545" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" />
+<path d="M417 456H545" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" />
+<path d="M1012 456H1109" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" />
+<path d="M1012 661H1114" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" />
+<path d="M1294 444H1349" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" />
+<path d="M760 234H789" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" marker-start="url(#a)" />
+<path d="M658 309V370" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" marker-start="url(#a)" />
+<path d="M896 309V370" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" marker-start="url(#a)" />
+<path d="M779 618V653" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" marker-start="url(#a)" />
+<path d="M615 726H686" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" marker-start="url(#a)" />
+<path d="M664 511Q739 582 833 511" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)" marker-start="url(#a)" stroke-dasharray="7 7"/>
+<path d="M10 875Q10 927 75 927H1525Q1590 927 1590 875" fill="none" stroke="#132b3a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="346" y="260" width="104" height="44" rx="21" fill="#132b3a" stroke="#132b3a" stroke-width="2.4" />
+<text x="398" y="289" font-size="21" font-weight="700" fill="white">ASI01</text>
+<rect x="346" y="316" width="104" height="44" rx="21" fill="#132b3a" stroke="#132b3a" stroke-width="2.4" />
+<text x="398" y="345" font-size="21" font-weight="700" fill="white">ASI03</text>
+<rect x="346" y="372" width="104" height="44" rx="21" fill="#132b3a" stroke="#132b3a" stroke-width="2.4" />
+<text x="398" y="401" font-size="21" font-weight="700" fill="white">ASI09</text>
+<rect x="883" y="413" width="104" height="44" rx="21" fill="#132b3a" stroke="#132b3a" stroke-width="2.4" />
+<text x="935" y="442" font-size="21" font-weight="700" fill="white">ASI10</text>
+<rect x="697" y="562" width="104" height="44" rx="21" fill="#132b3a" stroke="#132b3a" stroke-width="2.4" />
+<text x="749" y="591" font-size="21" font-weight="700" fill="white">ASI07</text>
+<rect x="1254" y="502" width="104" height="44" rx="21" fill="#132b3a" stroke="#132b3a" stroke-width="2.4" />
+<text x="1306" y="531" font-size="21" font-weight="700" fill="white">ASI02</text>
+<rect x="573" y="790" width="104" height="44" rx="21" fill="#132b3a" stroke="#132b3a" stroke-width="2.4" />
+<text x="625" y="819" font-size="21" font-weight="700" fill="white">ASI06</text>
+<rect x="628" y="905" width="104" height="44" rx="21" fill="#132b3a" stroke="#132b3a" stroke-width="2.4" />
+<text x="680" y="934" font-size="21" font-weight="700" fill="white">ASI04</text>
+<rect x="748" y="905" width="104" height="44" rx="21" fill="#132b3a" stroke="#132b3a" stroke-width="2.4" />
+<text x="800" y="934" font-size="21" font-weight="700" fill="white">ASI05</text>
+<rect x="868" y="905" width="104" height="44" rx="21" fill="#132b3a" stroke="#132b3a" stroke-width="2.4" />
+<text x="920" y="934" font-size="21" font-weight="700" fill="white">ASI08</text></svg>
