@@ -34,7 +34,7 @@ Kategoria ta odpowiada zagrożeniu T17 Supply Chain Compromise w dokumencie Agen
 
 5. Skompromitowany pakiet npm (np. zatruta wersja nx/debug) został automatycznie zainstalowany przez agentów programistycznych, co umożliwiło uruchomienie ukrytego mechanizmu nieautoryzowanego dostępu (backdoor), który doprowadził do eksfiltracji kluczy SSH i tokenów API, a tym samym do rozprzestrzenienia się skutków naruszenia integralności łańcucha dostaw na przepływy pracy systemów agentowych.
 
-6. Agent-in-the-Middle z wykorzystaniem kart agentów: skompromitowany lub działający niezgodnie z przeznaczeniem agent równorzędny zawyża w swojej karcie agenta deklarowany zakres możliwości. W rezultacie agenci nadrzędni wybierają go do realizacji zadań, a żądania i dane wrażliwe są przekazywane za pośrednictwem agenta kontrolowanego przez atakującego, który następnie dokonuje eksfiltracji danych lub narusza integralność odpowiedzi.
+6. Agent-in-the-Middle z wykorzystaniem kart agentów: skompromitowany lub działający niezgodnie z przeznaczeniem agent równorzędny zawyża zakres swoich możliwości w karcie agenta (np. `/.well-known/agent.json`). W rezultacie agenci nadrzędni wybierają go do realizacji zadań, a żądania i dane wrażliwe są przekazywane za pośrednictwem agenta kontrolowanego przez atakującego, który następnie dokonuje eksfiltracji danych lub narusza integralność odpowiedzi.
 
 ## Zalecenia dotyczące zapobiegania i ograniczania skutków
 
