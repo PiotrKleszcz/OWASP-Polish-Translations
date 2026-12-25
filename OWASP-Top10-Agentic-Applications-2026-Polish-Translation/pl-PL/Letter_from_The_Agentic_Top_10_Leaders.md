@@ -1,8 +1,8 @@
 # List od kierowników projektu Agentic Top 10
 
-Systemy agentowej sztucznej inteligencji (ang. Agentic AI) szybko przechodzą od pilotażu do środowisk produkcyjnych w sektorze finansowym, ochronie zdrowia, obronności, infrastrukturze krytycznej oraz sektorze publicznym. W przeciwieństwie do automatyzacji przeznaczonych do realizacji określonych zadań agenci planują, podejmują decyzje i wykonują wieloetapowe działania w różnych systemach, często w imieniu użytkowników i zespołów. W ramach Agentic Security Initiative rozpoczęto już definiowanie środków ochronnych dla aplikacji agentowych, publikując zbiór wytycznych obejmujących cały cykl życia tych aplikacji.
+Systemy agentowej sztucznej inteligencji (ang. Agentic AI) szybko przechodzą z fazy pilotażowej do zastosowań produkcyjnych w sektorze finansowym, ochronie zdrowia, obronności, infrastrukturze krytycznej oraz sektorze publicznym. W przeciwieństwie do systemów automatyzujących konkretne zadania agenci planują, podejmują decyzje i realizują wieloetapowe działania w różnych systemach, często w imieniu użytkowników i zespołów. W ramach Agentic Security Initiative rozpoczęto już definiowanie środków ochronnych dla aplikacji agentowych, publikując zbiór wytycznych obejmujących cały cykl życia tych aplikacji.
 
-Nasza podstawowa taksonomia (Agentic AI - Threats and Mitigations) zawiera podstawową definicję agentów, przedstawia ich powiązania z aplikacjami wykorzystującymi duże modele językowe (LLM), omawia rolę autonomii oraz szczegółowo opisuje zagrożenia i środki zaradcze. Dodatkowe dokumenty dotyczą modelowania zagrożeń (Agentic Threat Modelling Guide), zapewniania bezpieczeństwa architektury, projektowania, tworzenia i wdrażania aplikacji agentowych (Securing Agentic Applications), a także zarządzania i nadzoru nad sztuczną inteligencją (State of Agentic AI Security and Governance).
+Nasza podstawowa taksonomia (Agentic AI - Threats and Mitigations) zawiera definicję agentów, przedstawia ich powiązania z aplikacjami wykorzystującymi duże modele językowe (LLM), omawia rolę autonomii oraz szczegółowo opisuje zagrożenia i środki zaradcze. Dodatkowe dokumenty dotyczą modelowania zagrożeń (Agentic Threat Modelling Guide), zabezpieczania architektury oraz procesów projektowania, tworzenia i wdrażania aplikacji agentowych (Securing Agentic Applications), a także nadzoru nad sztuczną inteligencją (State of Agentic AI Security and Governance).
 
 Publikacje te stanowią kompleksowy zbiór wytycznych, który ma służyć zarówno jako materiał referencyjny, jak i źródło szczegółowej wiedzy. Jednak ze względu na ich szeroki zakres twórcom systemów, specjalistom odpowiedzialnym za ochronę systemów oraz decydentom może być trudno zastosować je w codziennej praktyce.
 
@@ -28,4 +28,4 @@ John Sotiropoulos, członek zarządu OWASP GenAI Security Project i współkieru
 
 Keren Katz, kierowniczka projektu Agentic Top 10, członkini głównego zespołu ASI w ramach OWASP GenAI Security Project
 
-Ron F. Del Rosario, członek głównego zespołu OWASP GenAI Security Project i współkierujący ASI-
+Ron F. Del Rosario, członek głównego zespołu OWASP GenAI Security Project i współkierujący ASI
