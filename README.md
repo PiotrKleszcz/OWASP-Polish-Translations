@@ -14,6 +14,7 @@ This repository brings together Polish translations of OWASP publications, with 
 | API Security Top 10 | 2023 | [OWASP API Security Top 10 — 2023](OWASP-API-Security-Top10-2023-Polish-Translation/) |
 | Top 10 for LLM Applications | 2025 | [OWASP LLM Top 10 — 2025](OWASP-LLM-Top10-2025-Polish-Translation/) |
 | GenAI LLM Top 10 | 2026 | [OWASP LLM Top 10 — 2026](OWASP-LLM-Top10-2026-Polish-Translation/) |
+| Top 10 for Agentic Applications | 2026 | [OWASP Top 10 for Agentic Applications — 2026](OWASP-Top10-Agentic-Applications-2026-Polish-Translation/) |
 
 Each project directory contains the translated materials, relevant documentation, and licensing information.
 
