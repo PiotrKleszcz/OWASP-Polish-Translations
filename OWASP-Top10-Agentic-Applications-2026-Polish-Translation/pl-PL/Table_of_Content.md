@@ -12,11 +12,11 @@ Typowe przykłady podatności 9
 
 Przykładowe scenariusze ataków 10
 
-Wytyczne dotyczące zapobiegania i łagodzenia skutków 10
+Zalecenia dotyczące zapobiegania i ograniczania skutków 10
 
 Materiały źródłowe 11
 
-## ASI02: Niewłaściwe użycie i wykorzystywanie narzędzi 12
+## ASI02: Niewłaściwe użycie i nadużywanie narzędzi 12
 
 Opis 12
 
@@ -24,7 +24,7 @@ Typowe przykłady podatności 12
 
 Przykładowe scenariusze ataków 13
 
-Wytyczne dotyczące zapobiegania i łagodzenia skutków 13
+Zalecenia dotyczące zapobiegania i ograniczania skutków 13
 
 Materiały źródłowe 14
 
@@ -36,7 +36,7 @@ Typowe przykłady podatności 15
 
 Przykładowe scenariusze ataków 16
 
-Wytyczne dotyczące zapobiegania i łagodzenia skutków 17
+Zalecenia dotyczące zapobiegania i ograniczania skutków 17
 
 Materiały źródłowe 17
 
@@ -48,7 +48,7 @@ Typowe przykłady podatności 18
 
 Przykładowe scenariusze ataków 19
 
-Wytyczne dotyczące zapobiegania i łagodzenia skutków 20
+Zalecenia dotyczące zapobiegania i ograniczania skutków 20
 
 Materiały źródłowe 20
 
@@ -60,7 +60,7 @@ Typowe przykłady podatności 21
 
 Przykładowe scenariusze ataków 22
 
-Wytyczne dotyczące zapobiegania i łagodzenia skutków 22
+Zalecenia dotyczące zapobiegania i ograniczania skutków 22
 
 Materiały źródłowe 23
 
@@ -72,11 +72,11 @@ Typowe przykłady podatności 24
 
 Przykładowe scenariusze ataków 25
 
-Wytyczne dotyczące zapobiegania i łagodzenia skutków 25
+Zalecenia dotyczące zapobiegania i ograniczania skutków 25
 
 Materiały źródłowe 26
 
-## ASI07: Niedostatecznie zabezpieczona komunikacja między agentami 27
+## ASI07: Niezabezpieczona komunikacja między agentami 27
 
 Opis 27
 
@@ -84,7 +84,7 @@ Typowe przykłady podatności 27
 
 Przykładowe scenariusze ataków 28
 
-Wytyczne dotyczące zapobiegania i łagodzenia skutków 28
+Zalecenia dotyczące zapobiegania i ograniczania skutków 28
 
 Materiały źródłowe 29
 
@@ -96,7 +96,7 @@ Typowe przykłady podatności 31
 
 Przykładowe scenariusze ataków 31
 
-Wytyczne dotyczące zapobiegania i łagodzenia skutków 32
+Zalecenia dotyczące zapobiegania i ograniczania skutków 32
 
 Materiały źródłowe 32
 
@@ -108,7 +108,7 @@ Typowe przykłady podatności 33
 
 Przykładowe scenariusze ataków 34
 
-Wytyczne dotyczące zapobiegania i łagodzenia skutków 34
+Zalecenia dotyczące zapobiegania i ograniczania skutków 34
 
 Materiały źródłowe 35
 
@@ -120,24 +120,24 @@ Typowe przykłady podatności 36
 
 Przykładowe scenariusze ataków 37
 
-Wytyczne dotyczące zapobiegania i łagodzenia skutków 37
+Zalecenia dotyczące zapobiegania i ograniczania skutków 37
 
 Materiały źródłowe 38
 
-## Załącznik A - Macierz mapowania zabezpieczeń agentowej AI OWASP 39
+## Dodatek A – Macierz powiązań bezpieczeństwa agentowej AI według OWASP 39
 
-## Załącznik B - Powiązanie z OWASP CycloneDX i AIBOM 41
+## Dodatek B – Powiązanie z OWASP CycloneDX i AIBOM 41
 
-## Załącznik C - Mapowanie pomiędzy OWASP Non-Human Identities Top 10 (2025) a OWASP Agentic AI Top 10 42
+## Dodatek C – Mapowanie powiązań między OWASP Non-Human Identities Top 10 (2025) a OWASP Agentic AI Top 10 42
 
-## Załącznik D - Rejestr exploitów i incydentów dotyczących systemów agentowych ASI 44
+## Dodatek D – Rejestr exploitów i incydentów dotyczących systemów agentowych ASI 44
 
 Tabela exploitów i incydentów 44
 
-## Załącznik E – Skróty 50
+## Dodatek E – Skróty 50
 
 ## Podziękowania 52
 
 ## Sponsorzy projektu OWASP GenAI Security Project 55
 
-## Wspierający projekt 56
+## Organizacje wspierające projekt 56
