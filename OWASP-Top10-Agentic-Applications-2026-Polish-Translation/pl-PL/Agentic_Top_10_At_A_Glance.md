@@ -11,4 +11,4 @@
 - ASI07: Niezabezpieczona komunikacja między agentami
 - ASI08: Awarie kaskadowe
 - ASI09: Wykorzystywanie zaufania człowieka do agenta
-- ASI10: Agenci działający poza kontrolą
+- ASI10: Agenci działający niezgodnie z przeznaczeniem
