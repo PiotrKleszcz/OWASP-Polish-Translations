@@ -1,4 +1,3 @@
-
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1696" height="1846" viewBox="0 0 1696 1846">
 
   <image href="images/OWASP_Top_10_For_Agentic_Applications_2026_Figure_3.png" xlink:href="images/OWASP_Top_10_For_Agentic_Applications_2026_Figure_3.png" width="1696" height="1846"/>
@@ -27,18 +26,18 @@
       <text id="t4" x="501" y="1104">Opis</text>
       <text id="t5" x="501" y="1172">Typowe przykłady podatności</text>
       <text id="t6" x="501" y="1240">Przykładowe scenariusze ataków</text>
-      <text id="t7" x="501" y="1307">Wytyczne dotyczące zapobiegania i łagodzenia skutków</text>
+      <text id="t7" x="501" y="1307">Zalecenia dotyczące zapobiegania i ograniczania skutków</text>
       <text id="t8" x="501" y="1369">Materiały źródłowe</text>
     </g>
 
     <!-- ASI02 -->
-    <text id="t9" x="459" y="1449" font-size="30" font-weight="700">ASI02: Niewłaściwe użycie i wykorzystywanie narzędzi</text>
+    <text id="t9" x="459" y="1449" font-size="30" font-weight="700">ASI02: Niewłaściwe użycie i nadużywanie narzędzi</text>
 
     <g font-size="26">
       <text id="t10" x="501" y="1517">Opis</text>
       <text id="t11" x="501" y="1585">Typowe przykłady podatności</text>
       <text id="t12" x="501" y="1653">Przykładowe scenariusze ataków</text>
-      <text id="t13" x="501" y="1721">Wytyczne dotyczące zapobiegania i łagodzenia skutków</text>
+      <text id="t13" x="501" y="1721">Zalecenia dotyczące zapobiegania i ograniczania skutków</text>
       <text id="t14" x="501" y="1783">Materiały źródłowe</text>
     </g>
 
