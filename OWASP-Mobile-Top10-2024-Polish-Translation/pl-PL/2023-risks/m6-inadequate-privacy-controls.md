@@ -65,9 +65,9 @@ Aplikacja może być podatna na zagrożenia wynikające z niedostatecznych mecha
 
 Aplikacja wykorzystująca dane PII może je ujawnić w taki sam sposób jak wszelkie inne dane wrażliwe. Dzieje się tak przede wszystkim poprzez:
 
-- Niezabezpieczone przechowywanie danych i niezabezpieczoną komunikację (por. [M5](m5-insecure-communication), [M9](m9-insecure-data-storage));
-- Dostęp do danych przy niedostatecznie zabezpieczonym uwierzytelnianiu i autoryzacji (por. [M3](m3-insecure-authentication-authorization), [M1](m1-improper-credential-usage)); oraz
-- Ataki wewnętrzne na izolowane środowisko aplikacji (por. [M2](m2-inadequate-supply-chain-security), [M4](m4-insufficient-input-output-validation), [M8](m8-security-misconfiguration)).
+- Niezabezpieczone przechowywanie danych i niezabezpieczoną komunikację (por. [M5](m5-insecure-communication.md), [M9](m9-insecure-data-storage.md));
+- Dostęp do danych przy niedostatecznie zabezpieczonym uwierzytelnianiu i autoryzacji (por. [M3](m3-insecure-authentication-authorization.md), [M1](m1-improper-credential-usage.md)); oraz
+- Ataki wewnętrzne na izolowane środowisko aplikacji (por. [M2](m2-inadequate-supply-chain-security.md), [M4](m4-insufficient-input-output-validation.md), [M8](m8-security-misconfiguration.md)).
 
 Pozostałe kategorie zagrożeń OWASP Mobile Top 10 dostarczają bardziej szczegółowych informacji na temat podatności aplikacji na poszczególne wektory ataku.
 
