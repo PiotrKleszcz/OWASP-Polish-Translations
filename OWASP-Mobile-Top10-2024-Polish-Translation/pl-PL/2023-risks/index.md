@@ -15,7 +15,7 @@ title: "10 najważniejszych zagrożeń mobilnych – OWASP Mobile Top 10 2024 �
 - [M10: Niewystarczające zabezpieczenia kryptograficzne](m10-insufficient-cryptography.md)
 
 ## Porównanie edycji z 2016 i 2024 r.
-![Opis obrazu](/2023-risks/assets/images/comparison-owasp-10.png)
+![Porównanie edycji OWASP Mobile Top 10 z 2016 i 2024 r.](assets/images/comparison-owasp-10.png)
 
 
 ## Podatności, które nie znalazły się na ostatecznej liście Top 10, ale które możemy uwzględnić w przyszłości.
